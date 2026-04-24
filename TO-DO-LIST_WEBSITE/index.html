@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="todo-card" data-aos="zoom-in" data-aos-duration="800">
+            <header>
+                <h1>My Tasks</h1>
+                <p id="date-display"></p>
+            </header>
+            
+            <div class="input-section">
+                <input type="text" placeholder="What needs to be done?" id="input">
+                <button onclick="addfun()" aria-label="Add Task">
+                    <span class="plus-icon">+</span> Add
+                </button>
+            </div>
+
+            <ul id="text-list"></ul>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="javascript.js"></script>
+</body>
+</html>
